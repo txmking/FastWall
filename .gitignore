@@ -1,0 +1,12 @@
+# Default ignore everything to prevent accidental upload of personal wallpapers, history logs, or local configs
+*
+
+# Strict whitelist of clean project files (includes app icons)
+!.gitignore
+!LICENSE
+!README.md
+!FastWall.cs
+!FastWall.ico
+!icon.png
+!config.example.ini
+!build.bat
